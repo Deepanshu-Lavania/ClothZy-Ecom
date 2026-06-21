@@ -1,0 +1,4 @@
+backend/public/upload/*
+backend/public/upload/*.exe
+!backend/public/upload/.gitkeep
+.exe
